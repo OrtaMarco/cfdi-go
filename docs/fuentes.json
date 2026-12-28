@@ -1,5 +1,5 @@
 {
-  "consultado": "2026-11-09",
+  "consultado": "2026-12-27",
   "nota": "Foto de las fuentes oficiales; la compara y la rehace scripts/vigilar_fuentes.py. No se edita a mano salvo para añadir una fuente.",
   "documentos": [
     {
@@ -127,7 +127,7 @@
         "omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/MatrizDeErrores_CFDI_v40_20260325.xls",
         "omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/PregFrecCFDIVer4_0.pdf",
         "omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_33_31032023.xls",
-        "omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261106.xls",
+        "omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI_V_4_20261218.xls",
         "omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/cfdv33.pdf",
         "www.sat.gob.mx/sitio_internet/cfd/3/cadenaoriginal_3_3/cadenaoriginal_3_3.xslt",
         "www.sat.gob.mx/sitio_internet/cfd/3/cfdv33.xsd",
@@ -285,6 +285,6 @@
   "replica": {
     "repo": "phpcfdi/resources-sat-xml",
     "rama": "master",
-    "commit": "be6963fcb22425dc6055634e0b8dfd5cee50021d"
+    "commit": "bd52abdfa6056edb075a86fd2cbe0ddb8fa5960a"
   }
 }

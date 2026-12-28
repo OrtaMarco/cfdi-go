@@ -17,8 +17,8 @@ import "regexp"
 //   - cfd/catalogos/Nomina/catNomina.xsd 29466a43c0f92433b947c3eeecfba6ae832af45a379b2b3aee5fee77c064c1ad
 //   - cfd/implocal/implocal.xsd 2c443aff32d5122555561b7a715d54c34ef86815ec525605a35ac901b23f851a
 //   - cfd/CartaPorte/CartaPorte31.xsd 4a113f7df14c60b00fb2aa81937a8064533a42a31b5eb1531b0d4f178800be5b
-//   - cfd/catalogos/ComExt/catComExt.xsd 09dd6366beb1bda8654d3c120101f065b02be93622b54d8f9392d2096d00e38c
-//   - cfd/catalogos/CartaPorte/catCartaPorte.xsd aa22699d4bb42a2ecbbf77a5c2965ee622624f8ec596edf5fb372ed6a88ec065
+//   - cfd/catalogos/ComExt/catComExt.xsd a368bcc858ea6f358ba8c9ace37c2444b4786cb32ec656fc59f47334cce375f0
+//   - cfd/catalogos/CartaPorte/catCartaPorte.xsd 14c1ce56ec39cefeb29b70b9d1887edb6809ef171ce1fc0acc06f60a4ba9b1e0
 //   - cfd/Pagos/Pagos10.xsd f499ae546ce7b7ab83ed3cebdf221127cb5ec35888f55a96f76aa7631655ccfa
 //   - cfd/CartaPorte/CartaPorte30.xsd b3478008a2b83a5c0b7c50fc53f00c9ef228e0a310776ae8e53a89e7c8203802
 //   - cfd/CartaPorte/CartaPorte20.xsd 6802aa91c19d0e30257bed7107829d6cd06d9972f603588b267e5232a59914ee

@@ -50,11 +50,6 @@ jobs:
       - name: Resumen de cobertura
         run: go tool cover -func=cobertura.out | tail -n 1
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: cobertura-go-${{ matrix.go }}
-          path: cobertura.out
-
   vulnerabilidades:
     name: govulncheck
     runs-on: ubuntu-latest

@@ -14,7 +14,7 @@ distribuye bajo The Unlicense (dominio público). cadena_reglas.go se genera a p
 
 Esquemas XSD (internal/genxsd/xsd/sitio_internet/): publicados por el SAT en
 http://www.sat.gob.mx/sitio_internet/, copiados sin cambios de la misma réplica de
-phpcfdi/resources-sat-xml (commit be6963fcb22425dc6055634e0b8dfd5cee50021d, The Unlicense).
+phpcfdi/resources-sat-xml (commit bd52abdfa6056edb075a86fd2cbe0ddb8fa5960a, The Unlicense).
 esquema_reglas.go y esquema_catalogos.go se generan a partir de ellos.
 
 Hojas XSLT y esquemas XSD del CFDI de Retenciones e información de pagos 1.0 y 2.0 y de sus complementos
